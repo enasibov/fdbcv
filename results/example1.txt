@@ -1,0 +1,4 @@
+identical argmax labels: True
+DBCV(argmax) U1=0.408915 U2=0.408915
+F-DBCV exact integral U1=0.414156 U2=0.493943
+coverage U1=0.996154 U2=0.965385

@@ -1,0 +1,31 @@
+dataset,group,m_type,m,rho
+moons_noise0,Synthetic 2-D,ambient,2,0.3843873517786562
+moons_noise0,Synthetic 2-D,TwoNN,2.2362659384231756,0.5464426877470356
+moons_noise10,Synthetic 2-D,ambient,2,0.5279503105590062
+moons_noise10,Synthetic 2-D,TwoNN,2.3555687874696556,0.8046301524562395
+moons_noise20,Synthetic 2-D,ambient,2,0.5493506493506494
+moons_noise20,Synthetic 2-D,TwoNN,2.345078263678825,0.6740259740259741
+circles_noise0,Synthetic 2-D,ambient,2,0.6259877085162422
+circles_noise0,Synthetic 2-D,TwoNN,2.1919474054692563,0.6259877085162422
+circles_noise10,Synthetic 2-D,ambient,2,0.39938080495356043
+circles_noise10,Synthetic 2-D,TwoNN,2.205522874648751,0.5583075335397317
+circles_noise20,Synthetic 2-D,ambient,2,0.48947368421052634
+circles_noise20,Synthetic 2-D,TwoNN,2.1546659898086777,0.4982456140350877
+vardens_noise0,Synthetic 2-D,ambient,2,0.5582905982905982
+vardens_noise0,Synthetic 2-D,TwoNN,2.012559185694709,0.5582905982905982
+vardens_noise10,Synthetic 2-D,ambient,2,0.5452991452991452
+vardens_noise10,Synthetic 2-D,TwoNN,1.9294615839640485,0.5856410256410256
+vardens_noise20,Synthetic 2-D,ambient,2,0.5338461538461539
+vardens_noise20,Synthetic 2-D,TwoNN,1.9865652587818798,0.5007692307692309
+blobs5d_noise0,High-dimensional,ambient,5,0.9096818337324666
+blobs5d_noise0,High-dimensional,TwoNN,4.886576057005801,0.9007868628121793
+blobs5d_noise10,High-dimensional,ambient,5,0.9377777777777777
+blobs5d_noise10,High-dimensional,TwoNN,5.158009748739871,0.9377777777777777
+blobs10d_noise0,High-dimensional,ambient,10,0.9344719414430117
+blobs10d_noise0,High-dimensional,TwoNN,8.767962521121964,0.9344719414430117
+blobs10d_noise10,High-dimensional,ambient,10,0.9322149948647723
+blobs10d_noise10,High-dimensional,TwoNN,8.96569401741319,0.9465936323176994
+blobs20d_noise0,High-dimensional,ambient,20,0.9684951653134106
+blobs20d_noise0,High-dimensional,TwoNN,13.052582993870073,0.9724842767295597
+blobs20d_noise10,High-dimensional,ambient,20,0.9375722543352601
+blobs20d_noise10,High-dimensional,TwoNN,13.354436390115392,0.927552986512524

@@ -1,0 +1,102 @@
+dataset,partition,cluster,size,edges,equal_to_core_distance
+moons_noise0,ground truth,0,150,149,147
+moons_noise0,ground truth,1,150,149,148
+moons_noise0,HDBSCAN,0,150,149,147
+moons_noise0,HDBSCAN,1,150,149,148
+moons_noise0,DBSCAN,0,150,149,148
+moons_noise0,DBSCAN,1,150,149,147
+moons_noise0,KMeans,0,152,151,147
+moons_noise0,KMeans,1,148,147,146
+moons_noise10,ground truth,0,150,149,147
+moons_noise10,ground truth,1,150,149,148
+moons_noise10,HDBSCAN,0,160,159,157
+moons_noise10,HDBSCAN,1,154,153,150
+moons_noise10,DBSCAN,0,158,157,154
+moons_noise10,DBSCAN,1,160,159,157
+moons_noise10,KMeans,0,166,165,162
+moons_noise10,KMeans,1,164,163,160
+moons_noise20,ground truth,0,150,149,147
+moons_noise20,ground truth,1,150,149,148
+moons_noise20,HDBSCAN,0,165,164,161
+moons_noise20,HDBSCAN,1,167,166,164
+moons_noise20,DBSCAN,0,177,176,173
+moons_noise20,DBSCAN,1,168,167,164
+moons_noise20,KMeans,0,183,182,179
+moons_noise20,KMeans,1,177,176,173
+circles_noise0,ground truth,0,150,149,145
+circles_noise0,ground truth,1,150,149,146
+circles_noise0,HDBSCAN,0,150,149,146
+circles_noise0,HDBSCAN,1,150,149,145
+circles_noise0,DBSCAN,0,150,149,146
+circles_noise0,DBSCAN,1,150,149,145
+circles_noise0,KMeans,0,146,145,141
+circles_noise0,KMeans,1,154,153,150
+circles_noise10,ground truth,0,150,149,145
+circles_noise10,ground truth,1,150,149,146
+circles_noise10,HDBSCAN,0,158,157,154
+circles_noise10,HDBSCAN,1,37,36,34
+circles_noise10,HDBSCAN,2,18,17,15
+circles_noise10,HDBSCAN,3,10,9,9
+circles_noise10,HDBSCAN,4,35,34,32
+circles_noise10,KMeans,0,165,164,161
+circles_noise10,KMeans,1,165,164,160
+circles_noise20,ground truth,0,150,149,145
+circles_noise20,ground truth,1,150,149,146
+circles_noise20,HDBSCAN,0,31,30,27
+circles_noise20,HDBSCAN,1,61,60,57
+circles_noise20,HDBSCAN,2,166,165,161
+circles_noise20,HDBSCAN,3,35,34,30
+circles_noise20,KMeans,0,186,185,180
+circles_noise20,KMeans,1,174,173,166
+vardens_noise0,ground truth,0,100,99,97
+vardens_noise0,ground truth,1,100,99,98
+vardens_noise0,ground truth,2,100,99,94
+vardens_noise0,HDBSCAN,0,100,99,97
+vardens_noise0,HDBSCAN,1,98,97,91
+vardens_noise0,HDBSCAN,2,89,88,86
+vardens_noise0,DBSCAN,0,87,86,84
+vardens_noise0,DBSCAN,1,99,98,93
+vardens_noise0,DBSCAN,2,100,99,97
+vardens_noise0,KMeans,0,101,100,98
+vardens_noise0,KMeans,1,97,96,96
+vardens_noise0,KMeans,2,102,101,96
+vardens_noise10,ground truth,0,100,99,97
+vardens_noise10,ground truth,1,100,99,98
+vardens_noise10,ground truth,2,100,99,94
+vardens_noise10,HDBSCAN,0,103,102,101
+vardens_noise10,HDBSCAN,1,101,100,97
+vardens_noise10,HDBSCAN,2,95,94,93
+vardens_noise10,DBSCAN,0,92,91,89
+vardens_noise10,DBSCAN,1,102,101,98
+vardens_noise10,DBSCAN,2,102,101,100
+vardens_noise10,KMeans,0,108,107,104
+vardens_noise10,KMeans,1,107,106,105
+vardens_noise10,KMeans,2,115,114,112
+vardens_noise20,ground truth,0,100,99,97
+vardens_noise20,ground truth,1,100,99,98
+vardens_noise20,ground truth,2,100,99,94
+vardens_noise20,HDBSCAN,0,102,101,100
+vardens_noise20,HDBSCAN,1,109,108,106
+vardens_noise20,HDBSCAN,2,104,103,100
+vardens_noise20,DBSCAN,0,108,107,105
+vardens_noise20,DBSCAN,1,105,104,101
+vardens_noise20,DBSCAN,2,102,101,100
+vardens_noise20,KMeans,0,124,123,120
+vardens_noise20,KMeans,1,123,122,118
+vardens_noise20,KMeans,2,113,112,111
+blobs5d,ground truth,0,75,74,74
+blobs5d,ground truth,1,75,74,73
+blobs5d,ground truth,2,75,74,71
+blobs5d,ground truth,3,75,74,74
+blobs5d,HDBSCAN,0,75,74,73
+blobs5d,HDBSCAN,1,75,74,71
+blobs5d,HDBSCAN,2,75,74,74
+blobs5d,HDBSCAN,3,75,74,74
+blobs5d,DBSCAN,0,75,74,74
+blobs5d,DBSCAN,1,75,74,73
+blobs5d,DBSCAN,2,75,74,74
+blobs5d,DBSCAN,3,74,73,70
+blobs5d,KMeans,0,75,74,71
+blobs5d,KMeans,1,75,74,74
+blobs5d,KMeans,2,75,74,73
+blobs5d,KMeans,3,75,74,74
